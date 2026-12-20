@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "*.blade.php": "blade"
+    },
+    "emmet.includeLanguages": {
+        "blade": "html"
+    },
+    "intelephense.environment.includePaths": [
+        "drivercash/vendor",
+        "drivercash/app"
+    ],
+    "intelephense.diagnostics.undefinedVariables": false,
+    "intelephense.diagnostics.undefinedProperties": false
+}
